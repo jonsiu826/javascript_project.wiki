@@ -10,6 +10,7 @@ A production README
 
 ### Wireframes
 https://wireframe.cc/UjP8nC
+https://wireframe.cc/xbS7e3
 
 ### Architecture and Technologies
 Vanilla DOM, CSS, HTML
