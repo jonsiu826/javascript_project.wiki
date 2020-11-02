@@ -1,0 +1,24 @@
+Background
+Cat and Mouse is a game where the user will play as the cat. The goal of the game is to catch the mouse within the allotted time. A various amount of cannons will be along the top and bottom border and will randomly shoot a laser out. Users will need to avoid the lasers being shot while attempting to catch the mouse.  After each level, there will be additional cannons that will shoot more lasers. 
+Functionality & MVP
+With this game, users will be able to:
+Start, pause, and reset the game 
+Move their character up, down, left, and right
+In addition, this project will include:
+An About greeting page describing the background and rules of the game
+A production README
+
+Wireframes
+Architecture and Technologies
+Vanilla DOM, CSS, HTML
+
+Implementation Timeline
+Day 1: Develop the backend for the cat and mouse functionality. (Cat functionality will be to move left right up down. Be able to render a grid by the end of the day.
+
+Day 2: Develop the cat and mouse to render on the front end. Begin to work on the functionality of the cannons
+
+Day 3: Have cannons render. Create functionality for cannons to shoot	
+
+Day 4: Implement functionality for pop up modal for when a user successfully completes a level
+ 
+Day 5: Create a game over modal for if a laser hits the cat or if time runs out
