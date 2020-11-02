@@ -1,6 +1,5 @@
 ### Background
-Cat and Mouse is a game where the user will play as the cat. The goal of the game is to catch the mouse within the allotted time. A various amount of cannons will be along the top and bottom border and will randomly shoot a laser out. Users will need to avoid the lasers being shot while attempting to catch the mouse.  After each level, there will be additional cannons that will shoot more lasers. 
-Functionality & MVP
+Basket Catching - A user controls a baskets that are located on the bottom of a grid. Balls begin to fall from the top of the grid at a specific speed and it is the players job to make sure the baskets catch the balls. Basket will grow larger if the player successfully catches 5 consecutive balls. As levels progress, bombs will also begin to fall. If a player catches bomb or lets a ball hits the ground, the game will be over.
 With this game, users will be able to:
 Start, pause, and reset the game 
 Move their character up, down, left, and right
