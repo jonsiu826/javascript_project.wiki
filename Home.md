@@ -9,7 +9,7 @@ An About greeting page describing the background and rules of the game
 A production README
 
 ### Wireframes
-![image][https://github.com/jonsiu826/javascript_project/blob/main/images/Screen%20Shot%202020-11-02%20at%2010.32.52%20AM.png]
+![image](https://github.com/jonsiu826/javascript_project/blob/main/images/Screen%20Shot%202020-11-02%20at%2010.32.52%20AM.png)
 
 ### Architecture and Technologies
 Vanilla DOM, CSS, HTML
