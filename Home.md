@@ -1,5 +1,5 @@
 ### Background
-Basket Catching - A user controls a baskets that are located on the bottom of a grid. Balls begin to fall from the top of the grid at a specific speed and it is the players job to make sure the baskets catch the balls. Basket will grow larger if the player successfully catches 5 consecutive balls. As levels progress, bombs will also begin to fall. If a player catches bomb or lets a ball hits the ground, the game will be over.
+BasketBombs - A user controls a baskets that are located on the bottom of a grid. Balls begin to fall from the top of the grid at a specific speed and it is the players job to make sure the baskets catch the balls. Basket will grow larger if the player successfully catches 5 consecutive balls. As levels progress, bombs will also begin to fall. If a player catches bomb or lets a ball hits the ground, the game will be over.
 With this game, users will be able to:
 Start, pause, and reset the game 
 Move their character up, down, left, and right
@@ -14,12 +14,12 @@ A production README
 Vanilla JS, CSS, HTML
 
 ### Implementation Timeline
-Day 1: Develop the backend for the cat and mouse functionality. (Cat functionality will be to move left right up down. Be able to render a grid by the end of the day.
+Day 1: Develop the backend for the basket functionality. (Basket functionality will be to move left and right. Be able to render a grid by the end of the day.
 
-Day 2: Develop the cat and mouse to render on the front end. Begin to work on the functionality of the cannons
+Day 2: Develop the backend for the items being dropped. 
 
-Day 3: Have cannons render. Create functionality for cannons to shoot	
+Day 3: Have falling items render	
 
-Day 4: Implement functionality for pop up modal for when a user successfully completes a level
+Day 4: Implement functionality for message for when a user successfully completes a level
  
-Day 5: Create a game over modal for if a laser hits the cat or if time runs out
+Day 5: Create a game over message if the user catches a bomb
