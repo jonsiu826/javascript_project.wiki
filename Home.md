@@ -11,7 +11,7 @@ A production README
 ![image](https://github.com/jonsiu826/javascript_project/blob/main/images/Screen%20Shot%202020-11-02%20at%2010.32.52%20AM.png)
 
 ### Architecture and Technologies
-Vanilla DOM, CSS, HTML
+Vanilla JS, CSS, HTML
 
 ### Implementation Timeline
 Day 1: Develop the backend for the cat and mouse functionality. (Cat functionality will be to move left right up down. Be able to render a grid by the end of the day.
