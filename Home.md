@@ -10,7 +10,7 @@ BasketBombs - A user controls a baskets that are located on the bottom of a grid
 * A production README
 
 ### Wireframes
-![image](https://github.com/jonsiu826/javascript_project/blob/main/images/Screen%20Shot%202020-11-02%20at%2010.32.52%20AM.png)
+![image](https://github.com/jonsiu826/javascript_project/blob/main/assets/Screen%20Shot%202020-11-02%20at%2010.32.52%20AM.png)
 
 ### Architecture and Technologies
 Vanilla JS, CSS, HTML
