@@ -17,6 +17,15 @@ BasketBombs - A user controls a baskets that are located on the bottom of a grid
 ### Architecture and Technologies
 Vanilla JS, CSS, HTML
 
+### MVPs
+1. Start and reset game
+
+2. Game Difficulties(easy, medium, hard)
+
+3. Implement bomb and basketball and randomizer functionality
+
+4. Scoreboard to indicate player's current score and highest score
+
 ### Implementation Timeline
 Day 1: Develop the backend for the basket functionality. (Basket functionality will be to move left and right. Be able to render a grid by the end of the day.
 
