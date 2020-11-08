@@ -1,3 +1,5 @@
+[Live Link](https://jonsiu826.github.io/javascript_project/)
+
 ### Background
 BasketBombs - A user controls a baskets that are located on the bottom of a grid. Balls begin to fall from the top of the grid at a specific speed and it is the players job to make sure the baskets catch the balls. As balls begin to fall, bombs will also begin to fall. If a player catches bomb or lets a ball hits the ground, the game will be over.
 
